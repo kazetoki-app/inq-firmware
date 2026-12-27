@@ -1,0 +1,15 @@
+InQ firmware v1.1.1
+git commit      : unknown
+source sha256   : c724112ca8a3582f446f5a6162ba84484184b93a3e153a0b8e35658a43f002ed  (xiao_epaper_ble/ の *.ino *.cpp *.c *.h)
+board (FQBN)    : Seeeduino:nrf52:xiaonRF52840Plus
+board package   : Seeed nRF52 Boards 1.1.13
+SoftDevice      : S140 7.3.0 (build setting; not included in the UF2)
+compiler        : arm-none-eabi-gcc (GNU Tools for Arm Embedded Processors 9-2019-q4-major) 9.2.1 20191025 (release) [ARM/arm-9-branch revision 277599]
+arduino-cli     : arduino-cli  Version: 1.6.0 Commit: 50a0e80da Date: 2026-11-10T15:30:56Z
+core sources    : unmodified (matches CORE_FINGERPRINT)
+core fingerprint: c3350590935aecf1484994e07ce8f140fec0619ef793ab72da1de6068d01aaf8
+crypto          : ARM CryptoCell CC310 excluded (build_support/inq_no_cryptocell.h; NRF_CRYPTOCELL undefined for all translation units)
+user libraries  : none (built with an empty library folder; GxEPD2 / Adafruit GFX / BusIO are not used)
+EPD profile     : 2 (standard: datasheet 0xF7 update)
+BLE protocol    : v2
+sha256          : 7c74883783c91ef2d300b1023dff93a3e85dc2720a595dcf0ca4b29d9d14a2e2
